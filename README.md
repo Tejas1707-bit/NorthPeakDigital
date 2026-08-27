@@ -1,14 +1,14 @@
-# NorthPeak Digital
+# NorthPeak Digital:-
 
 A premium, production-ready one-page agency website built with **HTML5**, **CSS3**, and **Vanilla JavaScript**.
 
 Built for the [Digital Heroes](https://digitalheroesco.com) Web Development internship assessment.
 
-## Live Preview
+## Live Preview:-
 
 Open `index.html` in your browser, or deploy to [Vercel](https://vercel.com) / [GitHub Pages](https://pages.github.com) with zero configuration.
 
-## Features
+## Features:-
 
 - Sticky navigation with smooth scrolling and active section highlighting
 - Mobile hamburger menu with keyboard support
@@ -22,7 +22,7 @@ Open `index.html` in your browser, or deploy to [Vercel](https://vercel.com) / [
 - Semantic HTML5, CSS custom properties, and modular JavaScript
 - Accessibility: skip link, ARIA labels, focus indicators, form labels
 
-## Project Structure
+## Project Structure:-
 
 ```
 northpeak-digital/
@@ -34,9 +34,9 @@ northpeak-digital/
 └── README.md
 ```
 
-## Getting Started
+## Getting Started:-
 
-### Local Development
+### Local Development:-
 
 No build step required. Simply open the project:
 
@@ -48,33 +48,33 @@ start index.html
 npx serve .
 ```
 
-### Deploy to Vercel
+### Deploy to Vercel:-
 
 1. Push this repository to GitHub
 2. Import the repo at [vercel.com/new](https://vercel.com/new)
 3. Deploy — no build command or output directory needed
 
-### Deploy to GitHub Pages
+### Deploy to GitHub Pages:-
 
 1. Push to GitHub
 2. Go to **Settings → Pages**
 3. Set source to `main` branch, root folder
 4. Save
 
-## Tech Stack
+## Tech Stack:-
 
 - HTML5 (semantic markup)
 - CSS3 (Flexbox, Grid, custom properties, animations)
 - Vanilla JavaScript (ES6+, modular IIFE pattern)
 
-## Browser Support
+## Browser Support:-
 
 - Chrome (latest)
 - Firefox (latest)
 - Safari (latest)
 - Edge (latest)
 
-## License
+## License:-
 
 This project was created as an assessment submission. All rights reserved.
 
