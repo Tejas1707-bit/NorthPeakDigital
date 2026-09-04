@@ -23,7 +23,6 @@ Open `index.html` in your browser, or deploy to [Vercel](https://vercel.com) / [
 - Accessibility: skip link, ARIA labels, focus indicators, form labels
 
 ## Project Structure:-
-
 ```
 northpeak-digital/
 ├── index.html          # Main HTML document
